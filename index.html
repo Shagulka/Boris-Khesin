@@ -26,39 +26,76 @@
   <meta property="og:title" content="Boris Khesin">
   <meta property="og:description"
     content="Economics & Computer Science student at Grinnell College — technology consulting, applied research, and software.">
+  <meta property="og:site_name" content="Boris Khesin">
   <meta property="og:locale" content="en_US">
-  <meta name="twitter:card" content="summary">
+  <meta property="og:image" content="https://khesin.net/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt"
+    content="Boris Khesin — Economics and Computer Science, Grinnell College, Class of 2028.">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Boris Khesin">
   <meta name="twitter:description"
     content="Economics & Computer Science student at Grinnell College — technology consulting, applied research, and software.">
+  <meta name="twitter:image" content="https://khesin.net/assets/og.png">
+  <meta name="twitter:image:alt"
+    content="Boris Khesin — Economics and Computer Science, Grinnell College, Class of 2028.">
 
   <meta name="theme-color" content="#f7f4ee" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#1a1611" media="(prefers-color-scheme: dark)">
 
-  <link rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f7f4ee'/%3E%3Ctext x='32' y='43' font-family='Georgia, serif' font-size='30' font-weight='600' fill='%2301411c' text-anchor='middle'%3EBK%3C/text%3E%3C/svg%3E">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Boris Khesin",
-  "url": "https://khesin.net/",
-  "email": "mailto:boris@khesin.net",
-  "sameAs": [
-    "https://github.com/Shagulka",
-    "https://www.linkedin.com/in/boris-khesin/"
-  ],
-  "alumniOf": {
-    "@type": "CollegeOrUniversity",
-    "name": "Grinnell College"
-  },
-  "homeLocation": {
-    "@type": "Place",
-    "name": "Grinnell, Iowa"
-  },
-  "knowsLanguage": ["English", "Russian", "Mandarin Chinese"],
-  "description": "Economics & Computer Science student at Grinnell College, Class of 2028."
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://khesin.net/#website",
+      "url": "https://khesin.net/",
+      "name": "Boris Khesin",
+      "alternateName": "khesin.net"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://khesin.net/#profile",
+      "url": "https://khesin.net/",
+      "name": "Boris Khesin — Economics & Computer Science",
+      "dateModified": "2026-07-24",
+      "isPartOf": {
+        "@id": "https://khesin.net/#website"
+      },
+      "mainEntity": {
+        "@id": "https://khesin.net/#boris-khesin"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://khesin.net/#boris-khesin",
+      "name": "Boris Khesin",
+      "url": "https://khesin.net/",
+      "email": "mailto:boris@khesin.net",
+      "sameAs": [
+        "https://github.com/Shagulka",
+        "https://www.linkedin.com/in/boris-khesin/"
+      ],
+      "affiliation": {
+        "@type": "CollegeOrUniversity",
+        "name": "Grinnell College"
+      },
+      "alumniOf": {
+        "@type": "EducationalOrganization",
+        "name": "Moscow State School 57"
+      },
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Grinnell, Iowa"
+      },
+      "knowsLanguage": ["English", "Russian", "Mandarin Chinese"],
+      "description": "Economics & Computer Science student at Grinnell College, Class of 2028."
+    }
+  ]
 }
 </script>
 
@@ -842,6 +879,7 @@
               spanning recursion, arithmetic, and memory-mapped I/O.</p>
             <figure class="project-figure">
               <img src="assets/pips-cpu.png"
+                width="2000" height="1086" loading="lazy" decoding="async"
                 alt="The PIPS processor datapath in Logisim: program counter, instruction memory, microprogram ROM, register file, ALU, and data memory wired together.">
               <figcaption>The full datapath in Logisim — control ROM, register file, ALU, and memory-mapped I/O.</figcaption>
             </figure>
@@ -869,11 +907,13 @@
             <div class="phone-shots">
               <figure class="phone-shot">
                 <img src="assets/tarot-choose.jpg"
+                  width="644" height="1400" loading="lazy" decoding="async"
                   alt="The Tarot app's reading picker, listing 3-card Day, 4-card Week, 5-card Love, and 5-card Career spreads.">
                 <figcaption>Choosing a spread.</figcaption>
               </figure>
               <figure class="phone-shot">
                 <img src="assets/tarot-reading.jpg"
+                  width="644" height="1400" loading="lazy" decoding="async"
                   alt="A three-card tarot spread — The Sun, The Tower, The High Priestess — with an AI-generated reading below.">
                 <figcaption>A spread with a Gemini-written reading.</figcaption>
               </figure>
@@ -891,11 +931,13 @@
             <div class="project-figure-pair">
               <figure class="project-figure">
                 <img src="assets/nonhuman-bee.jpg"
+                  width="1200" height="1196" loading="lazy" decoding="async"
                   alt="A room rendered as a mosaic of hexagonal tiles, simulating a bee's compound-eye vision.">
                 <figcaption>Bee — the compound eye, rendered as a hexagonal mosaic.</figcaption>
               </figure>
               <figure class="project-figure">
                 <img src="assets/nonhuman-dog.jpg"
+                  width="1200" height="1048" loading="lazy" decoding="async"
                   alt="A classroom rendered in muted blues and yellows with reds washed out, simulating a dog's dichromatic vision.">
                 <figcaption>Dog — dichromatic vision, with reds and greens collapsed toward yellow.</figcaption>
               </figure>

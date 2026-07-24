@@ -2,12 +2,22 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://khesin.net/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-07-24</lastmod>
   </url>
   <url>
     <loc>https://khesin.net/stories.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <lastmod>2026-07-24</lastmod>
+  </url>
+  <url>
+    <loc>https://khesin.net/Boris_Khesin_CV.pdf</loc>
+    <lastmod>2026-07-24</lastmod>
+  </url>
+  <url>
+    <loc>https://khesin.net/papers/state-corporate-taxes.pdf</loc>
+    <lastmod>2026-07-24</lastmod>
+  </url>
+  <url>
+    <loc>https://khesin.net/papers/covid19-mortality.pdf</loc>
+    <lastmod>2026-07-24</lastmod>
   </url>
 </urlset>
