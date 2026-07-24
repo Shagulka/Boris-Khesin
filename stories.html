@@ -602,13 +602,16 @@
       <h2>Teaching Myself to Fine-Tune a Model</h2>
       <p class="story-meta">Three weeks of transformers, one old laptop, and a country that blocked the tools</p>
 
-      <p>Early 2023. I wanted to fine-tune a language model to imitate how my friends text. I had no course and no mentor,
-        so I read until I understood how transformers actually work — about three weeks of it — exported years of
-        group-chat messages, cleaned them, and fine-tuned a GPT model on the result.</p>
+      <p>Early 2023. I wanted to fine-tune a language model to text the way my friends do. With no course and no mentor,
+        I read until I understood how transformers actually work — about three weeks of it. The base model was
+        <strong>ruGPT3XL</strong>, Sber's 1.3-billion-parameter Russian GPT-3, the right fit for chats that were in
+        Russian.</p>
 
-      <p>The harder problem was compute. The only machine I had was an old laptop, and the usual cloud training services
-        were closed to me where I lived. Rather than treat that as the end of the project, I engineered my own way to the
-        compute I needed and trained the model anyway.</p>
+      <p>The training data I had to build myself: no export existed, so I wrote a custom scraper to pull a group chat's
+        full message history and cleaned it into a dataset. Then came the harder problem — compute. Fine-tuning a
+        1.3-billion-parameter model on the only machine I had, an old laptop, was already a stretch, and the usual cloud
+        training services were closed to me where I lived. Rather than treat that as the end of the project, I engineered
+        my own way to the compute I needed and trained the model anyway.</p>
 
       <div class="lesson">
         <span class="lesson-label">What I took from it</span>
@@ -617,8 +620,9 @@
           end as the end.</p>
       </div>
 
-      <p>I presented the work at an AI conference during a summer program in Moscow Oblast. That talk led directly to the
-        product internship at Tinkoff Bank — which is how a weekend curiosity became the first line of a career.</p>
+      <p>I presented the finished model at an AI conference run as part of the Sistema Camp summer 2023 program, in front
+        of representatives from Russia's largest tech firms — Tinkoff, Sberbank, and MTS. That talk led directly to the
+        product internship at Tinkoff Bank, which is how a summer project became the first line of a career.</p>
 
       <figure class="story-figure">
         <img src="assets/gpt-presentation.jpg"
