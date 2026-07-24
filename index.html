@@ -445,6 +445,36 @@
       max-width: 62ch;
     }
 
+    .course-line {
+      display: grid;
+      grid-template-columns: 8.5rem 1fr;
+      gap: 0.1rem 1rem;
+      margin: 0.45rem 0 0;
+      font-size: 0.95rem;
+      max-width: 62ch;
+    }
+
+    .course-line dt {
+      font-variant: small-caps;
+      letter-spacing: 0.5px;
+      color: var(--ink-soft);
+    }
+
+    .course-line dd {
+      margin: 0;
+    }
+
+    @media (max-width: 520px) {
+      .course-line {
+        grid-template-columns: 1fr;
+        gap: 0 0;
+      }
+
+      .course-line dd {
+        margin-bottom: 0.4rem;
+      }
+    }
+
     .entry-minor {
       opacity: 0.72;
       padding: 0.8rem 0;
@@ -1094,13 +1124,17 @@
                   Science</span></span>
               <span class="entry-date">Aug 2024 – May 2028</span>
             </div>
-            <p class="entry-desc">GPA 3.77; Dean's List in Spring 2025, Fall 2025, and Spring 2026 — every term after
-              the first (Grinnell's cut is a 3.75 term GPA). Coursework in Econometrics, Microeconomic Analysis,
-              International Economics, Applied Statistics, and Calculus II, and in Data Structures &amp; Algorithms,
-              Discrete Structures, Computer Organization &amp; Architecture, and Software Design &amp; Development.
-              Fall 2026 adds Analysis of Algorithms, Operating Systems &amp; Parallel Algorithms, Macroeconomic
-              Analysis, and Beginning Chinese. Debate Leader of the Grinnell College Debate Union; second of 11 teams
-              at the Pioneer Weekend entrepreneurial contest.</p>
+            <p class="entry-desc">GPA 3.77, and Dean's List every term since my first.</p>
+            <dl class="course-line">
+              <dt>Economics</dt>
+              <dd>Econometrics · Microeconomic Analysis · International Economics · Applied Statistics · Calculus II</dd>
+              <dt>Computer Science</dt>
+              <dd>Data Structures &amp; Algorithms · Discrete Structures · Computer Organization &amp; Architecture ·
+                Software Design &amp; Development</dd>
+              <dt>Fall 2026</dt>
+              <dd>Analysis of Algorithms · Operating Systems &amp; Parallel Algorithms · Macroeconomic Analysis ·
+                Beginning Chinese</dd>
+            </dl>
           </div>
 
           <div class="entry">
