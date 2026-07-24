@@ -873,10 +873,12 @@
           <div class="project">
             <p class="project-title">PIPS — 16-bit CPU &amp; Assembler</p>
             <span class="project-stack">Logisim · Python</span>
-            <p class="project-desc">A microcoded 16-bit CPU built with a partner in Logisim for a computer organization
-              course, with a custom ALU, register file, and shifter driven by a control-ROM microprogram across 16
-              opcodes. Paired with a Python assembler supporting 40+ instructions, verified with 14 test programs
-              spanning recursion, arithmetic, and memory-mapped I/O.</p>
+            <p class="project-desc">A microcoded 16-bit CPU built with Rayane Nossair in Logisim for Computer
+              Organization &amp; Architecture (CSC-211), with a custom ALU, register file, and shifter driven by a
+              control-ROM microprogram across 16 opcodes. Paired with a Python assembler supporting 40+ instructions,
+              verified with 14 test programs spanning recursion, arithmetic, and memory-mapped I/O. The project earned
+              a perfect score. The code stays private — it is graded coursework, and publishing a solution would hand
+              next year's class the answer. I am happy to walk through it privately.</p>
             <figure class="project-figure">
               <img src="assets/pips-cpu.png"
                 width="2000" height="1086" loading="lazy" decoding="async"
@@ -902,8 +904,9 @@
             <p class="project-title">Tarot App</p>
             <span class="project-stack">Swift · SwiftUI</span>
             <p class="project-desc">An iOS app for AI-powered tarot readings. Pick a spread — a 3-card Day, 4-card
-              Week, or 5-card Love or Career reading — draw the cards, and get an AI-generated interpretation of the
-              whole spread, designed to Apple's Human Interface Guidelines.</p>
+              Week, or 5-card Love or Career reading — draw the cards, and get a Gemini-written interpretation of the
+              whole spread. Every card also has its own page, an almanac of meanings across day, love, and finance
+              drawn from Stefanie Caponi's <em>Guided Tarot</em>. Built to Apple's Human Interface Guidelines.</p>
             <div class="phone-shots">
               <figure class="phone-shot">
                 <img src="assets/tarot-choose.jpg"
@@ -926,8 +929,9 @@
           <div class="project">
             <p class="project-title">Non-Human Vision</p>
             <span class="project-stack">Unity · C#</span>
-            <p class="project-desc">A team-built VR/XR simulation of non-human animal visual systems, with custom
-              shaders replicating species-specific color perception and fields of view.</p>
+            <p class="project-desc">A VR/XR simulation of non-human animal visual systems, built with a team as the
+              final project for Software Design &amp; Development (CSC-324). My part was the graphics: custom shaders
+              replicating species-specific color perception and fields of view.</p>
             <div class="project-figure-pair">
               <figure class="project-figure">
                 <img src="assets/nonhuman-bee.jpg"
@@ -941,6 +945,24 @@
                   alt="A classroom rendered in muted blues and yellows with reds washed out, simulating a dog's dichromatic vision.">
                 <figcaption>Dog — dichromatic vision, with reds and greens collapsed toward yellow.</figcaption>
               </figure>
+            </div>
+          </div>
+
+          <div class="project">
+            <p class="project-title">Grinnell Rating Extension</p>
+            <span class="project-stack">JavaScript · Chrome · Python</span>
+            <p class="project-desc">A Chrome extension that puts Rate My Professors scores on Grinnell's course
+              registration page, next to each instructor's name while you register. A content script rewrites the
+              faculty cell with the rating, the number of ratings, would-take-again, difficulty, and a link to the
+              profile, and watches the table, since results reload as you page and filter. The 190-professor database
+              ships inside the extension, so nothing is fetched while you browse and it asks for one page's access and
+              no more. A separate Python job builds that file: Selenium walks the college's own course search to
+              collect every instructor teaching, then each name is matched against Rate My Professors and confirmed by
+              hand, because matching names across two sites is unreliable. Built in August 2024, my first month at
+              Grinnell. Both the extension's popup and its README say the same thing — a rating is a poor sole measure
+              of a course, and the data goes stale.</p>
+            <div class="project-links">
+              <a class="project-link" href="https://github.com/Shagulka/GrinnellRatingExtension">View on GitHub →</a>
             </div>
           </div>
 
@@ -966,11 +988,13 @@
 
           <div class="paper">
             <p class="paper-title">Economic, Demographic, and Policy Factors in COVID-19 Mortality Across Countries</p>
-            <p class="paper-meta">with B. Pilling and J. Pada — Grinnell College, December 2025 · R</p>
-            <p class="paper-desc">A cross-national analysis of COVID-19 deaths per capita and per case across 150
-              countries. Univariable and multivariable regressions in R with nested-model F-tests, log transformations,
-              and residual diagnostics identify HDI as the strongest predictor of deaths per capita, and population
-              density as the strongest predictor of deaths per case.</p>
+            <p class="paper-meta">with B. Pilling and J. Pada — Grinnell College, December 2025, revised July 2026 · R</p>
+            <p class="paper-desc">A cross-national analysis of COVID-19 deaths per capita and per case, built on an
+              October 2020 snapshot and the 149 countries with complete data. Linear regressions on logged outcomes in
+              R, with nested-model F-tests and residual diagnostics: HDI carries the deaths-per-capita model on its
+              own, and log population density is the only term that holds up individually for deaths per case. I wrote
+              most of the R and structured the paper. These are associations between country traits and reported
+              figures — richer countries also test and report more — not causes, and the paper says so.</p>
             <a class="project-link" href="papers/covid19-mortality.pdf">Read the paper (PDF) →</a>
           </div>
 
@@ -987,14 +1011,16 @@
             <div class="entry-head">
               <span class="entry-title">Grin &amp; Go — Second of 11 Teams <span class="entry-org">Pioneer Weekend
                   Entrepreneurial Contest</span></span>
-              <span class="entry-date">2025</span>
+              <span class="entry-date">Sep 2025</span>
             </div>
             <p class="entry-tags">Commercial Strategy · Financial Modeling</p>
-            <p class="entry-desc">In 48 hours, a team of five designed Grin &amp; Go — a campus network of refrigerated
-              smart vending machines stocked with real food, open at 2 a.m. I owned the financial model and the rollout:
-              unit economics from sourced costs to a break-even at 40.4% of expected spending (roughly 650 of 1,700
-              students) and $110,000 of projected annual profit, staged in three phases so each phase funded the next.
-              Second of 11 teams, with personal recognition from Grinnell College President Anne Harris.</p>
+            <p class="entry-desc">In 48 hours, a team of five — Syed Hassan, Daria Haynie, Virginia Oliver, Raahim
+              Sodha, and me — designed Grin &amp; Go, a campus network of refrigerated smart vending machines stocked
+              with real food, open at 2 a.m. I owned the financial model and the rollout: unit economics from sourced
+              costs to a break-even at 40.4% of expected spending (roughly 650 of 1,700 students) and $110,000 of
+              projected annual profit, staged in three phases so each phase funded the next. Second of 11 teams on
+              September 28, 2025, a $1,500 prize, and personal recognition from Grinnell College President Anne
+              Harris.</p>
             <a class="read-story" href="stories.html#grin-and-go">Read the story →</a>
           </div>
 
@@ -1036,8 +1062,8 @@
 
           <div class="skill-row">
             <p class="skill-cat">Frameworks &amp; Tools</p>
-            <p class="skill-items">Django, React.js, SwiftUI, Unity (C#), WebGL, Git, LaTeX, Logisim, Figma, Trello;
-              Unanet, Procore, Microsoft Entra</p>
+            <p class="skill-items">Django, React.js, SwiftUI, Unity (C#), WebGL, Selenium, Git, LaTeX, Logisim, Figma,
+              Trello; Unanet, Procore, Microsoft Entra</p>
           </div>
 
           <div class="skill-row">
@@ -1068,11 +1094,13 @@
                   Science</span></span>
               <span class="entry-date">Aug 2024 – May 2028</span>
             </div>
-            <p class="entry-desc">GPA 3.77; Dean's List every term after the first (Grinnell's cut is a 3.75 term GPA).
-              Coursework across Econometrics, Microeconomic Analysis, and International Economics, and Data Structures &amp;
-              Algorithms, Discrete Structures, Computer Organization &amp; Architecture, and Software Design &amp;
-              Development. Debate Leader of the Grinnell College Debate Union; second of 11 teams at the Pioneer Weekend
-              entrepreneurial contest.</p>
+            <p class="entry-desc">GPA 3.77; Dean's List in Spring 2025, Fall 2025, and Spring 2026 — every term after
+              the first (Grinnell's cut is a 3.75 term GPA). Coursework in Econometrics, Microeconomic Analysis,
+              International Economics, Applied Statistics, and Calculus II, and in Data Structures &amp; Algorithms,
+              Discrete Structures, Computer Organization &amp; Architecture, and Software Design &amp; Development.
+              Fall 2026 adds Analysis of Algorithms, Operating Systems &amp; Parallel Algorithms, Macroeconomic
+              Analysis, and Beginning Chinese. Debate Leader of the Grinnell College Debate Union; second of 11 teams
+              at the Pioneer Weekend entrepreneurial contest.</p>
           </div>
 
           <div class="entry">
