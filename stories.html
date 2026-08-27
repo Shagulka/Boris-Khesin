@@ -4,16 +4,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script>
-    (function () {
-      try {
-        var stored = localStorage.getItem('theme');
-        var theme = stored || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', theme);
-      } catch (e) { }
-    })();
-  </script>
-
   <title>Stories — Boris Khesin</title>
   <meta name="description"
     content="Stories behind Boris Khesin's work: Grin &amp; Go, a client event planner, a GPT fine-tune, and the path from Yandex Academy student to tutor.">
@@ -59,7 +49,8 @@
       --topbar-h: 3.2rem;
     }
 
-    :root[data-theme="light"] {
+    :root {
+      color-scheme: light dark;
       --bg: #f7f4ee;
       --bg-rgb: 247, 244, 238;
       --ink: #241f18;
@@ -69,14 +60,16 @@
       --card: #efe9dc;
     }
 
-    :root[data-theme="dark"] {
-      --bg: #1a1611;
-      --bg-rgb: 26, 22, 17;
-      --ink: #ece5d6;
-      --ink-soft: #a89d87;
-      --accent: #6dc798;
-      --rule: #3a3225;
-      --card: #221d16;
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1611;
+        --bg-rgb: 26, 22, 17;
+        --ink: #ece5d6;
+        --ink-soft: #a89d87;
+        --accent: #6dc798;
+        --rule: #3a3225;
+        --card: #221d16;
+      }
     }
 
     * {
@@ -156,39 +149,6 @@
 
     .top-nav a:hover {
       color: var(--accent);
-    }
-
-    .theme-toggle {
-      background: none;
-      border: 1px solid var(--rule);
-      border-radius: 999px;
-      width: 2rem;
-      height: 2rem;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--ink-soft);
-      cursor: pointer;
-      padding: 0;
-      flex-shrink: 0;
-    }
-
-    .theme-toggle:hover {
-      color: var(--accent);
-      border-color: var(--accent);
-    }
-
-    .icon-sun,
-    .icon-moon {
-      display: none;
-    }
-
-    :root[data-theme="dark"] .icon-sun {
-      display: inline-flex;
-    }
-
-    :root[data-theme="light"] .icon-moon {
-      display: inline-flex;
     }
 
     /* ---------- Page ---------- */
@@ -442,18 +402,6 @@
         <a href="#gpt">GPT Fine-Tune</a>
         <a href="#yandex-academy">Yandex Academy</a>
       </nav>
-      <button class="theme-toggle" aria-label="Toggle color theme" title="Toggle theme">
-        <span class="icon-sun"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linecap="round">
-            <circle cx="12" cy="12" r="4.2" />
-            <path
-              d="M12 2.5v2.2M12 19.3v2.2M21.5 12h-2.2M4.7 12H2.5M18.4 5.6l-1.5 1.5M7.1 16.9l-1.5 1.5M18.4 18.4l-1.5-1.5M7.1 7.1L5.6 5.6" />
-          </svg></span>
-        <span class="icon-moon"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor"
-            stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5Z" />
-          </svg></span>
-      </button>
     </div>
   </header>
 
@@ -699,17 +647,6 @@
     </footer>
 
   </div>
-
-  <script>
-    document.querySelectorAll('.theme-toggle').forEach(function (btn) {
-      btn.addEventListener('click', function () {
-        var current = document.documentElement.getAttribute('data-theme');
-        var next = current === 'dark' ? 'light' : 'dark';
-        document.documentElement.setAttribute('data-theme', next);
-        try { localStorage.setItem('theme', next); } catch (e) { }
-      });
-    });
-  </script>
 
 </body>
 
